@@ -20,7 +20,7 @@
 
 ## 2. 원본 위치 (원본 1개 · 위치 1곳 · 링크는 여러 곳)
 사실 하나는 한 곳에만 값으로 적고, 다른 곳에는 링크만 둔다(INDEX `다음 할 일`·`접속요약`·`열린할일`은 `할일` 탭에서 수식으로 자동 계산되는 보기라 직접 쓰지 않는다).
-AI 규정=GitHub / 프로젝트 목록=Sheets `BM_PROJECT_INDEX` / 공통 문서 목록=INDEX `공통문서` 탭 / 프로젝트 기억=Drive `PROJECT_READ` / 할 일·작업진입·재개지점=INDEX `할일` 탭 / 사업 기회(프로젝트 전 단계: 기본계획·업무계획·공고)=독립 `BM_DISCOVERY_INDEX` 연도별 원장(INDEX 공통문서에서 연결), 원문·요약은 `00_BM공통의 기존 사업발굴 폴더(INDEX 링크·폴더ID 기준)` / 브랜드 정의=각 `_GUIDE` / 실무자료·산출물=Shared Drive `BM` / 계정·권한=제한 접근권한대장(Airtable `BM_ACCESS_REGISTRY`의 `접근권한` 테이블; 운영 이관 전 등록·재조회 및 접근 제한 확인 필수) / 결재·인사·회계=Docswave / 디자인=Canva / 일정=Calendar / 대외소통=Gmail(원문) / 메일 1차 수집=INDEX `메일수집` 탭(Apps Script 자동수집, 메일 담당 AI가 우선 읽음) / 메일 처리 여부=INDEX `할일` 탭 / 메일 현황=INDEX `신규메일` 탭
+AI 규정=GitHub / 프로젝트 목록=Sheets `BM_PROJECT_INDEX` / 공통 업무 원장·서식·READ·LOG 진입=INDEX `공통문서` 탭 / 지침 탐색=권한별 지침대장(운영 전환 후) / 자동화 담당·주기·승인 범위=제한 자동화 업무분장대장(운영 전환 후) / 프로젝트 기억=Drive `PROJECT_READ` / 할 일·작업진입·재개지점=INDEX `할일` 탭 / 사업 기회(프로젝트 전 단계: 기본계획·업무계획·공고)=독립 `BM_DISCOVERY_INDEX` 연도별 원장(INDEX 공통문서에서 연결), 원문·요약은 `00_BM공통의 기존 사업발굴 폴더(INDEX 링크·폴더ID 기준)` / 브랜드 정의=각 `_GUIDE` / 실무자료·산출물=Shared Drive `BM` / 계정·권한=제한 접근권한대장(Airtable `BM_ACCESS_REGISTRY`의 `접근권한` 테이블; 운영 이관 전 등록·재조회 및 접근 제한 확인 필수) / 결재·인사·회계=Docswave / 디자인=Canva / 일정=Calendar / 대외소통=Gmail(원문) / 메일 1차 수집=INDEX `메일수집` 탭(Apps Script 자동수집, 메일 담당 AI가 우선 읽음) / 메일 처리 여부=INDEX `할일` 탭 / 메일 현황=INDEX `신규메일` 탭
 
 ## 3. 역할과 권한
 

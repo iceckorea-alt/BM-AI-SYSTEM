@@ -1,6 +1,6 @@
 # BM Digital 1.0 — 상위 원칙
 
-규정 v3.12 · 2026-11-07 · BM 디지털 운영 최상위 내부 기준. 매번 읽는 규칙은 Drive `BM_STARTER` 0장이고, `BM_CORE.md`는 세부가 필요할 때 해당 장만 읽는다. 원칙 해석이나 우선순위 충돌 판단이 필요할 때 이 문서를 읽는다.
+규정 v3.26 · 2026-12-24 · BM 디지털 운영 최상위 내부 기준. 매번 읽는 규칙은 Drive `BM_STARTER` 0장이고, `BM_CORE.md`는 세부가 필요할 때 해당 장만 읽는다. 원칙 해석이나 우선순위 충돌 판단이 필요할 때 이 문서를 읽는다.
 
 ## 1. 목적과 원칙
 직원(사람)과 직원이 쓰는 AI 도구가 같은 기준으로 업무를 찾고, 판단하고, 실행하고, 인수인계할 수 있는 환경을 만든다. 모든 규정과 기록은 아래 네 목표에 맞아야 한다.
@@ -22,12 +22,12 @@
 | 시스템 | 공식 역할 |
 |---|---|
 | GitHub `BM-AI-SYSTEM` (Public) | AI 운영규정·역할·Skills·자동화·연동문서·규정 변경이력 |
-| Google Shared Drive `BM` | 실무자료·최종 산출물, 실제 PROJECT_READ, 입구 `BM_STARTER` |
-| Google Sheets `BM_PROJECT_INDEX` | 전체 프로젝트 중앙 목록 |
+| Google Shared Drive `BM` | 실무자료·최종 산출물, 결재된 업무 문서(결재 묶음), 실제 PROJECT_READ, 입구 `BM_STARTER` |
+| Google Sheets `BM_PROJECT_INDEX` | BM서울·BM인천 프로젝트 중앙 목록(경의선책거리는 경의선 전용 원장, 서로 옮겨 적지 않음) |
 | PROJECT_READ (Drive) | 프로젝트별 현재 최종 상태·결정·다음 행동·핵심 링크 |
 | PROJECT_LOG·부록 (Drive) | 변경 이력(추가만) · 참조용 상세. 평소 읽지 않음 |
 | Airtable `BM_ACCESS_REGISTRY` | 계정·SNS·서비스 접속정보와 접근권한 대장 |
-| Docswave | 전자결재·기안·품의·지출·인사·근태·급여·계약 |
+| Docswave | 전자결재 기록(공문·기안·지출·보고·개설의 승인 사실), 인사·근태·급여·근로계약 |
 | Canva | 디자인 제작·편집 원본 |
 | Gmail (`info@` 메일 전용) | 대외 커뮤니케이션 |
 | Google Calendar | 공식 일정·행사·회의·마감 |

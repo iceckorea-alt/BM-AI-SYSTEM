@@ -1,10 +1,10 @@
 # PROJECT_RESULT_REPORT_TEMPLATE
 
-템플릿 v3.0 · 2026-10-21 · 마감 절차는 `governance/ops/OPS_CLOSING.md`. 이 문서는 결과보고서 서식만 담는다.
+템플릿 v3.0 · 2026-12-24 저장 위치 보완 · 마감 절차는 `governance/ops/OPS_CLOSING.md`. 이 문서는 결과보고서 서식만 담는다.
 
 **역할:** BM 프로젝트 마감 시 결과보고서(DOCX) 생성 기준  
 **실제 결과보고서 형식:** DOCX 기본  
-**실제 저장 위치:** 각 프로젝트 `05_성과·결과`  
+**실제 저장 위치:** 각 프로젝트 `05_결과·정산/01_결과보고` (2026년 이전은 READ에 연결된 기존 위치)  
 **공통 DOCX 표준서식:** Google Shared Drive `BM/00_BM공통/03_공통규정·서식/BM_프로젝트_결과보고서_표준서식.docx`  
 **권장 파일명:** `YYYYMMDD_결과보고서_프로젝트명.docx`
 

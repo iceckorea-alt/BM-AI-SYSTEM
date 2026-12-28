@@ -38,7 +38,7 @@
 
 ## 4. 정기 확인 절차
 ### Apps Script 1차 수집 기준
-- 실행: info@withbm.org Apps Script 프로젝트 `BM_메일수집`, 매일 07:00·13:00.
+- 실행: 매일 두 번 수집하고, 담당 AI는 수집이 끝난 뒤 판단한다. 실행 계정·프로그램·시각은 제한 자동화 업무분장대장이 원본이다.
 - 대상: `in:inbox`, `BM/접수` 라벨 없음, 최근 7일, 최대 50스레드.
 - 제외: 프로모션·소셜·제목 `(광고)`, 그리고 SKIP_SENDERS = `accounts.google.com`, `workspace-noreply@google.com`, `drive-shares-noreply@google.com`, `instagram.com`, `facebookmail.com`, `navimro.com`.
 - 수집 항목: 수신일시 · 보낸 이름 · 보낸 주소 · 제목 · 미리보기 150자 · 첨부명 · 메일 수 · info@ 답장 여부 · 자동분류(프로젝트ID) · 스레드ID · 링크.
